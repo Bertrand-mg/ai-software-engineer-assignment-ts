@@ -70,7 +70,7 @@ Assuming you have Node.js and npm installed.
 
 1. Clone the repository
 
-2. Install dependencies
+2. Install dependencies:
    npm install
 
 3. Run the test suite:
